@@ -14,7 +14,7 @@ I'm a 👨‍👩‍👧‍👦 Husband and Father, 🧑‍💻 Open Source enth
 
 ### 👷 Check out what I'm currently working on
 
-- [thephpleague/factory-muffin](https://github.com/thephpleague/factory-muffin) - Enables the rapid creation of objects for testing (6 days ago)
+- [thephpleague/factory-muffin](https://github.com/thephpleague/factory-muffin) - Enables the rapid creation of objects for testing (1 week ago)
 - [minidocks/frankenphp](https://github.com/minidocks/frankenphp) -  (1 month ago)
 - [minidocks/images](https://github.com/minidocks/images) - The smallest possible images for tools, applications and programming languages. (1 month ago)
 - [minidocks/base](https://github.com/minidocks/base) - A minimal Alpine base image modified for Docker-friendliness (4 months ago)
@@ -22,10 +22,10 @@ I'm a 👨‍👩‍👧‍👦 Husband and Father, 🧑‍💻 Open Source enth
 - [minidocks/tailwindcss](https://github.com/minidocks/tailwindcss) -  (4 months ago)
 - [minidocks/php](https://github.com/minidocks/php) - Docker image for PHP (6 months ago)
 - [webuni/front-matter](https://github.com/webuni/front-matter) - The most featured front matter (yaml, json, neon, toml) parser and dumper for PHP. (9 months ago)
-- [minidocks/flarum](https://github.com/minidocks/flarum) -  (10 months ago)
+- [minidocks/flarum](https://github.com/minidocks/flarum) -  (11 months ago)
 - [minidocks/python](https://github.com/minidocks/python) -  (11 months ago)
 
 ### 🔭 Latest releases I've contributed to
 
-- [thephpleague/factory-muffin](https://github.com/thephpleague/factory-muffin) ([v4.0.0](https://github.com/thephpleague/factory-muffin/releases/tag/v4.0.0), 6 days ago) - Enables the rapid creation of objects for testing
+- [thephpleague/factory-muffin](https://github.com/thephpleague/factory-muffin) ([v4.0.0](https://github.com/thephpleague/factory-muffin/releases/tag/v4.0.0), 1 week ago) - Enables the rapid creation of objects for testing
 - [webuni/front-matter](https://github.com/webuni/front-matter) ([2.1.0](https://github.com/webuni/front-matter/releases/tag/2.1.0), 2 years ago) - The most featured front matter (yaml, json, neon, toml) parser and dumper for PHP.
